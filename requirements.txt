@@ -1,0 +1,7 @@
+pygame
+numpy
+stable-baselines3
+matplotlib
+gym
+shimmy>=2.0
+ursina
